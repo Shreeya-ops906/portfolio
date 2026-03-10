@@ -329,25 +329,55 @@
   .footer-links a:hover { color: white; }
 
   /* ── RESPONSIVE ── */
+
+  /* Tablet */
   @media (max-width: 960px) {
     .hero { grid-template-columns: 1fr; }
     .hero-right { display: none; }
-    .section { padding: 64px 28px; }
+    .section { padding: 72px 40px; }
     nav { padding: 0 24px; }
     .nav-links { display: none; }
-    .hero-left { padding: 56px 28px; }
+    .hero-left { padding: 60px 40px; }
     .impact-grid { grid-template-columns: 1fr 1fr; }
     .skills-grid { grid-template-columns: 1fr 1fr; }
-    .vol-grid { grid-template-columns: 1fr; }
+    .vol-grid { grid-template-columns: 1fr 1fr; }
     .edu-grid { grid-template-columns: 1fr; }
     .exp-item { grid-template-columns: 1fr; gap: 8px; }
-    .awards-inner { grid-template-columns: 1fr; }
+    .awards-inner { grid-template-columns: 1fr; gap: 48px; }
+    .award-photo-wrap { order: 2; }
+    .awards-inner > div:not(.award-photo-wrap) { order: 1; }
     .award-photo-wrap img { height: 260px; }
     footer { flex-direction: column; gap: 16px; text-align: center; padding: 28px 24px; }
   }
+
+  /* Mobile */
   @media (max-width: 600px) {
+    .section { padding: 56px 24px; }
+    nav { padding: 0 20px; }
+    .hero-left { padding: 48px 24px; }
     .impact-grid { grid-template-columns: 1fr; }
     .skills-grid { grid-template-columns: 1fr; }
+    .vol-grid { grid-template-columns: 1fr; }
+    .section-sub { margin-bottom: 36px; }
+    .impact-card { padding: 28px 24px; }
+    .exp-item { padding: 28px 0; }
+    .awards-inner { gap: 32px; }
+    .award-photo-wrap img { height: 220px; }
+    .edu-grid { gap: 12px; }
+    .hero-sub { font-size: 15px; }
+  }
+
+  /* Small mobile */
+  @media (max-width: 400px) {
+    .section { padding: 44px 16px; }
+    .hero-left { padding: 40px 16px; }
+    nav { padding: 0 16px; }
+    .nav-cta { padding: 7px 14px; font-size: 12.5px; }
+    .impact-card { padding: 24px 16px; }
+    .vol-card { padding: 22px 18px; }
+    .hero-card { padding: 24px 20px; }
+    .exp-tags { gap: 4px; }
+    .skill-chip { padding: 6px 11px; font-size: 12.5px; }
   }
 </style>
 </head>
